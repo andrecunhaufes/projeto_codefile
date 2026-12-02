@@ -93,3 +93,5 @@ export class AppModule implements NestModule {
     consumidor.apply(CabecalhosSegurancaMiddleware).forRoutes('*');
   }
 }
+
+// teste barra
